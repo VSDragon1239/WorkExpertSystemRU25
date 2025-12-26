@@ -1,0 +1,488 @@
+{
+  "title": "Новая экспертная система",
+  "start_node_id": "1",
+  "nodes": [
+    {
+      "id": "1",
+      "node_type": "question",
+      "text": "Вам нужен XR HMD шлем?",
+      "answers": [
+        {
+          "text": "Да",
+          "next_id": "3"
+        },
+        {
+          "text": "Нет",
+          "next_id": "2"
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "node_type": "result",
+      "text": "«XR HMD не требуется (достаточно монитора/экрана)»",
+      "answers": []
+    },
+    {
+      "id": "3",
+      "node_type": "question",
+      "text": "Какой формат XR нужен?",
+      "answers": [
+        {
+          "text": "VR",
+          "next_id": "4"
+        },
+        {
+          "text": "MR",
+          "next_id": "10"
+        },
+        {
+          "text": "AR",
+          "next_id": "17"
+        },
+        {
+          "text": "Очки-дисплей",
+          "next_id": "19"
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "node_type": "question",
+      "text": "Где будет работать?",
+      "answers": [
+        {
+          "text": "ПК",
+          "next_id": "5"
+        },
+        {
+          "text": "PS5",
+          "next_id": "8"
+        },
+        {
+          "text": "Автономно",
+          "next_id": "9"
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "node_type": "question",
+      "text": "Нужны Базовые Станции SteamVR?",
+      "answers": [
+        {
+          "text": "Да",
+          "next_id": "6"
+        },
+        {
+          "text": "Нет",
+          "next_id": "7"
+        }
+      ]
+    },
+    {
+      "id": "6",
+      "node_type": "question",
+      "text": "Что важнее?",
+      "answers": [
+        {
+          "text": "Ультра-лёгкость",
+          "next_id": "20"
+        },
+        {
+          "text": "microOLED-чёткость",
+          "next_id": "21"
+        },
+        {
+          "text": "макс. Частота",
+          "next_id": "22"
+        },
+        {
+          "text": "разработка",
+          "next_id": "23"
+        }
+      ]
+    },
+    {
+      "id": "7",
+      "node_type": "question",
+      "text": "Главный Сценарий?",
+      "answers": [
+        {
+          "text": "Симуляторы (макс. Чёткость)",
+          "next_id": "24"
+        },
+        {
+          "text": "универсально (беспроводной PCVR)",
+          "next_id": "25"
+        },
+        {
+          "text": "Комфорт-бюджет",
+          "next_id": "26"
+        }
+      ]
+    },
+    {
+      "id": "8",
+      "node_type": "question",
+      "text": "Что Важнее?",
+      "answers": [
+        {
+          "text": "Просто топ-игры",
+          "next_id": "27"
+        },
+        {
+          "text": "«OLED+eye tracking»",
+          "next_id": "28"
+        }
+      ]
+    },
+    {
+      "id": "9",
+      "node_type": "question",
+      "text": "Бюджет?",
+      "answers": [
+        {
+          "text": "Бюджетно /",
+          "next_id": "29"
+        },
+        {
+          "text": "баланс-комфорт /",
+          "next_id": "30"
+        },
+        {
+          "text": "хочу MR тоже",
+          "next_id": "31"
+        }
+      ]
+    },
+    {
+      "id": "10",
+      "node_type": "question",
+      "text": "Какой Класс Решения Нужен?",
+      "answers": [
+        {
+          "text": "Премиум (пространственная работа) /",
+          "next_id": "11"
+        },
+        {
+          "text": "про (тренажёры) /",
+          "next_id": "13"
+        },
+        {
+          "text": "потребительский (MR игры)",
+          "next_id": "14"
+        }
+      ]
+    },
+    {
+      "id": "11",
+      "node_type": "question",
+      "text": "Вы В Экосистеме Apple И Готовы К Цене?",
+      "answers": [
+        {
+          "text": "Да",
+          "next_id": "12"
+        },
+        {
+          "text": "Нет",
+          "next_id": "14"
+        }
+      ]
+    },
+    {
+      "id": "12",
+      "node_type": "question",
+      "text": "Основной Сценарий?",
+      "answers": [
+        {
+          "text": "Работа/много окон /",
+          "next_id": "32"
+        },
+        {
+          "text": "кино-медиа",
+          "next_id": "33"
+        },
+        {
+          "text": "разработка",
+          "next_id": "34"
+        }
+      ]
+    },
+    {
+      "id": "13",
+      "node_type": "question",
+      "text": "Основной Сценарий?",
+      "answers": [
+        {
+          "text": "Тренажёры/обучение",
+          "next_id": "35"
+        },
+        {
+          "text": "дизайн-ревью/инж. Визуализация",
+          "next_id": "36"
+        }
+      ]
+    },
+    {
+      "id": "14",
+      "node_type": "question",
+      "text": "Важна Ли Компактность/Диоптрии/Режим «Очки»?",
+      "answers": [
+        {
+          "text": "Да",
+          "next_id": "15"
+        },
+        {
+          "text": "Нет",
+          "next_id": "16"
+        }
+      ]
+    },
+    {
+      "id": "15",
+      "node_type": "question",
+      "text": "Нужен PCVR-Стриминг?",
+      "answers": [
+        {
+          "text": "Да",
+          "next_id": "38"
+        },
+        {
+          "text": "Нет",
+          "next_id": "37"
+        }
+      ]
+    },
+    {
+      "id": "16",
+      "node_type": "question",
+      "text": "Что Важнее?",
+      "answers": [
+        {
+          "text": "Универсальность /",
+          "next_id": "39"
+        },
+        {
+          "text": "бюджет /",
+          "next_id": "40"
+        },
+        {
+          "text": "фитнес",
+          "next_id": "41"
+        }
+      ]
+    },
+    {
+      "id": "17",
+      "node_type": "question",
+      "text": "Нужно именно прозрачное See-Through (Не Passthrough-Камера)?",
+      "answers": [
+        {
+          "text": "Да",
+          "next_id": "18"
+        },
+        {
+          "text": "Нет",
+          "next_id": "10"
+        }
+      ]
+    },
+    {
+      "id": "18",
+      "node_type": "question",
+      "text": "Основной Сценарий?",
+      "answers": [
+        {
+          "text": "Remote assist/подсказки",
+          "next_id": "42"
+        },
+        {
+          "text": "3D-инструкции/обучение",
+          "next_id": "43"
+        }
+      ]
+    },
+    {
+      "id": "19",
+      "node_type": "question",
+      "text": "Где Будете Использовать?",
+      "answers": [
+        {
+          "text": "В дороге/Steam Deck /",
+          "next_id": "44"
+        },
+        {
+          "text": "домашнее кино /",
+          "next_id": "45"
+        },
+        {
+          "text": "работа (второй экран)",
+          "next_id": "46"
+        }
+      ]
+    },
+    {
+      "id": "20",
+      "node_type": "result",
+      "text": "«Bigscreen Beyond - ультра-лёгкий PCVR (steamvr Lighthouse)»",
+      "answers": []
+    },
+    {
+      "id": "21",
+      "node_type": "result",
+      "text": "«Bigscreen Beyond - microoled, высокая читаемость (steamvr Lighthouse)»",
+      "answers": []
+    },
+    {
+      "id": "22",
+      "node_type": "result",
+      "text": "«valve index - высокий fps/частоты, steamvr экосистема»",
+      "answers": []
+    },
+    {
+      "id": "23",
+      "node_type": "result",
+      "text": "«Valve Index - удобно для dev/тюнинга steamvr-сетапа»",
+      "answers": []
+    },
+    {
+      "id": "24",
+      "node_type": "result",
+      "text": "«pimax crystal light - high-res pcvr для симов»",
+      "answers": []
+    },
+    {
+      "id": "25",
+      "node_type": "result",
+      "text": "«Meta Quest 3 - PCVR wireless/Link + универсальность»",
+      "answers": []
+    },
+    {
+      "id": "26",
+      "node_type": "result",
+      "text": "«PICO 4 - удобный баланс + PCVR streaming»",
+      "answers": []
+    },
+    {
+      "id": "27",
+      "node_type": "result",
+      "text": "«playstation VR2 - VR для PS5 (быстрый старт)»",
+      "answers": []
+    },
+    {
+      "id": "28",
+      "node_type": "result",
+      "text": "«playstation VR2 - OLED + отслеживание взгляда»",
+      "answers": []
+    },
+    {
+      "id": "29",
+      "node_type": "result",
+      "text": "«Meta Quest 2 - недорогой вход в standalone VR»",
+      "answers": []
+    },
+    {
+      "id": "30",
+      "node_type": "result",
+      "text": "«PICO 4 - standalone VR, упор на комфорт/баланс веса»",
+      "answers": []
+    },
+    {
+      "id": "31",
+      "node_type": "result",
+      "text": "«Meta Quest 3 - standalone VR+MR (passthrough)»",
+      "answers": []
+    },
+    {
+      "id": "32",
+      "node_type": "result",
+      "text": "«Apple Vision Pro - spatial computing/продуктивность»",
+      "answers": []
+    },
+    {
+      "id": "33",
+      "node_type": "result",
+      "text": "«Apple Vision Pro - кино/медиа в ‘пространстве’»",
+      "answers": []
+    },
+    {
+      "id": "34",
+      "node_type": "result",
+      "text": "«Apple Vision Pro - dev/эксперименты со spatial»",
+      "answers": []
+    },
+    {
+      "id": "35",
+      "node_type": "result",
+      "text": "«Varjo XR-4 - профессиональный MR для тренажёров»",
+      "answers": []
+    },
+    {
+      "id": "36",
+      "node_type": "result",
+      "text": "«varjo xr-4 - детальная визуализация/ревью»",
+      "answers": []
+    },
+    {
+      "id": "37",
+      "node_type": "result",
+      "text": "«VIVE XR Elite - компактность/диоптрии, standalone»",
+      "answers": []
+    },
+    {
+      "id": "38",
+      "node_type": "result",
+      "text": "«VIVE XR Elite - гибрид: standalone + PC streaming»",
+      "answers": []
+    },
+    {
+      "id": "39",
+      "node_type": "result",
+      "text": "«Meta Quest 3 - лучший ‘всё-в-одном’ consumer MR»",
+      "answers": []
+    },
+    {
+      "id": "40",
+      "node_type": "result",
+      "text": "«Meta Quest 3S - бюджетный MR при современном уровне»",
+      "answers": []
+    },
+    {
+      "id": "41",
+      "node_type": "result",
+      "text": "«Meta Quest 3 - активные MR/VR сценарии (фитнес/движ)»",
+      "answers": []
+    },
+    {
+      "id": "42",
+      "node_type": "result",
+      "text": "«hololens 2 - удалённая помощь/подсказки hands-free»",
+      "answers": []
+    },
+    {
+      "id": "43",
+      "node_type": "result",
+      "text": "«hololens 2 - обучение и инструкции поверх реальности»",
+      "answers": []
+    },
+    {
+      "id": "44",
+      "node_type": "result",
+      "text": "«XREAL Air 2 - портативный большой экран»",
+      "answers": []
+    },
+    {
+      "id": "45",
+      "node_type": "result",
+      "text": "«XREAL Air 2 - ‘киноэкран’ дома без VR»",
+      "answers": []
+    },
+    {
+      "id": "46",
+      "node_type": "result",
+      "text": "«XREAL Air 2 - второй экран/текст/окна»",
+      "answers": []
+    }
+  ]
+}

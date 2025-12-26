@@ -1,0 +1,138 @@
+{
+  "title": "ЭС выбора HMD XR",
+  "start_node_id": "1",
+  "nodes": [
+    {
+      "id": "1",
+      "node_type": "question",
+      "text": "Вам нужен XR HMD шлем?",
+      "answers": [
+        {
+          "text": "Да",
+          "next_id": "3"
+        },
+        {
+          "text": "Нет",
+          "next_id": "2"
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "node_type": "result",
+      "text": "XR HMD не требуется",
+      "answers": []
+    },
+    {
+      "id": "3",
+      "node_type": "question",
+      "text": "Какой формат XR нужен?",
+      "answers": [
+        {
+          "text": "VR (Виртуальная реальность)",
+          "next_id": "4"
+        },
+        {
+          "text": "AR (Дополненная реальность)",
+          "next_id": null
+        },
+        {
+          "text": "MR (Смешанная реальность)",
+          "next_id": null
+        },
+        {
+          "text": "Очки-дисплей",
+          "next_id": null
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "node_type": "question",
+      "text": "Где будет работать?",
+      "answers": [
+        {
+          "text": "ПК",
+          "next_id": "5"
+        },
+        {
+          "text": "Play Station 5 (PS5)",
+          "next_id": null
+        },
+        {
+          "text": "Автономно",
+          "next_id": null
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "node_type": "question",
+      "text": "Нужны базовые станции SteamVR?",
+      "answers": [
+        {
+          "text": "Да",
+          "next_id": "6"
+        },
+        {
+          "text": "Нет",
+          "next_id": "9"
+        }
+      ]
+    },
+    {
+      "id": "6",
+      "node_type": "question",
+      "text": "Что важнее?",
+      "answers": [
+        {
+          "text": "Ультра-лёгкость",
+          "next_id": "7"
+        },
+        {
+          "text": "MicroOLED-чёткость",
+          "next_id": "7"
+        },
+        {
+          "text": "Макс. частота",
+          "next_id": "8"
+        },
+        {
+          "text": "Разработка",
+          "next_id": "8"
+        }
+      ]
+    },
+    {
+      "id": "7",
+      "node_type": "result",
+      "text": "Bigscreen Beyond",
+      "answers": []
+    },
+    {
+      "id": "8",
+      "node_type": "result",
+      "text": "Valve Index",
+      "answers": []
+    },
+    {
+      "id": "9",
+      "node_type": "question",
+      "text": "Главный сценарий?",
+      "answers": [
+        {
+          "text": "Симуляторы \n(макс. чёткость)",
+          "next_id": null
+        },
+        {
+          "text": "Универсально\n(беспроводной PCVR)",
+          "next_id": null
+        },
+        {
+          "text": "Комфорт-бюджет",
+          "next_id": null
+        }
+      ]
+    }
+  ]
+}
